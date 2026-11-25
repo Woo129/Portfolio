@@ -11,7 +11,7 @@
 
 | # | Session | 기간 | 주요 내용 |
 |:---:|---|---|---|
-| 1 | [**TOP Design Project**](./01_TOP/README.md) | 2026.10 | 5단 Pipeline · DC 합성 · **ICC2 RTL-to-GDSII** (Floorplan ~ Filler) |
+| 1 | [**Error Detection Design Project**](./01_TOP/README.md) | 2026.10 | 5단 Pipeline · DC 합성 · **ICC2 RTL-to-GDSII** (Floorplan ~ Filler) |
 | 2 | [**CISC Design Project**](./02_CISC/README.md) | 2026.10 | Multi-cycle FSM CISC · DC 합성 · **L자형 ICC2 P&R** · 6-corner MCMM · **StarRC / PrimeTime DMSA ECO** |
 | 3 | [**RISC Design Project**](./03_RISC/README.md) | 2026.07 | 16-bit RISC + SRAM Macro · DC 합성 · DRC 13건 → 0건 · 공정/셀 비교 |
 
