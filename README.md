@@ -3,7 +3,7 @@
 > RTL 설계 → Logic Synthesis → Physical Design(RTL-to-GDSII) → Sign-off 분석까지 직접 수행한 프로젝트를
 > **발표 자료(PPT) 페이지 순서대로** 정리한 포트폴리오입니다.
 
-📧 your.email@example.com
+📧 dnwhddus123@gmail.com
 
 ---
 
