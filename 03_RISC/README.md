@@ -302,97 +302,101 @@
 
 ![slide53](images/slide53.png)
 
-> **Slide 53** · CTS — clock_opt 전 → clock_opt 후 리포트 비교
-
-### 3-8. Routing
+> **Slide 53** · CTS — SRAM macro(DU/dm/u_sram_high, DU/dm/u_sram_low)와 노란색으로 표시된 net이 있는 레이아웃
 
 ![slide54](images/slide54.png)
 
-> **Slide 54** · Routing — EMS / Non-EMS Message summary (ZRT-022, ZRT-044, ZRT-619, ZRT-626, ZRT-703, ZRT-706, ZRT-707/718) 설명
+> **Slide 54** · CTS — clock_opt 전 → clock_opt 후 리포트 비교
+
+### 3-8. Routing
 
 ![slide55](images/slide55.png)
 
-> **Slide 55** · Routing — route 스크립트, antenna 규칙 설정, route 실행
+> **Slide 55** · Routing — EMS / Non-EMS Message summary (ZRT-022, ZRT-044, ZRT-619, ZRT-626, ZRT-703, ZRT-706, ZRT-707/718) 설명
 
 ![slide56](images/slide56.png)
 
-> **Slide 56** · Routing — set_app_options: Timing / Crosstalk 고려 배선, SI analysis enable, off grid track, Routability 최적화, stream_place 설명
+> **Slide 56** · Routing — route 스크립트, antenna 규칙 설정, route 실행
 
 ![slide57](images/slide57.png)
 
-> **Slide 57** · Routing — route_opt 전 → route_opt 후 레이아웃 비교
+> **Slide 57** · Routing — set_app_options: Timing / Crosstalk 고려 배선, SI analysis enable, off grid track, Routability 최적화, stream_place 설명
 
 ![slide58](images/slide58.png)
 
-> **Slide 58** · Routing — QoR / Congestion, route_opt 전 → route_opt 후 리포트 비교
+> **Slide 58** · Routing — route_opt 전 → route_opt 후 레이아웃 비교
 
 ![slide59](images/slide59.png)
 
-> **Slide 59** · Routing — Redundant via / threshold_voltage, route_opt 전 → route_opt 후 리포트 비교
+> **Slide 59** · Routing — QoR / Congestion, route_opt 전 → route_opt 후 리포트 비교
 
 ![slide60](images/slide60.png)
 
-> **Slide 60** · Routing — DRCs 1개 발생 (M2의 net가 너무 가까워서 생긴 문제, spec에 M2: 1.16으로 선언) → route_detail -incremental true
+> **Slide 60** · Routing — Redundant via / threshold_voltage, route_opt 전 → route_opt 후 리포트 비교
 
 ![slide61](images/slide61.png)
 
-> **Slide 61** · Routing — check_lvs, RT-204 설명 (DU/bne_control net에 연결된 유효한 pin이 1개뿐)
-
-### 3-9. Fillercell
+> **Slide 61** · Routing — DRCs 1개 발생 (M2의 net가 너무 가까워서 생긴 문제, spec에 M2: 1.16으로 선언) → route_detail -incremental true
 
 ![slide62](images/slide62.png)
 
-> **Slide 62** · Fillercell — create_stdcell_fillers -lib_cells $FILLERS, connect_pg_net 결과
+> **Slide 62** · Routing — check_lvs, RT-204 설명 (DU/bne_control net에 연결된 유효한 pin이 1개뿐)
+
+### 3-9. Fillercell
 
 ![slide63](images/slide63.png)
 
-> **Slide 63** · Fillercell — filler cell 삽입 스크립트와 결과 레이아웃
+> **Slide 63** · Fillercell — create_stdcell_fillers -lib_cells $FILLERS, connect_pg_net 결과
 
 ![slide64](images/slide64.png)
 
-> **Slide 64** · Fillercell — check_pg_connectivity, check_lvs, check_legality, check_pg_drc 결과
+> **Slide 64** · Fillercell — filler cell 삽입 스크립트와 결과 레이아웃
 
 ![slide65](images/slide65.png)
 
-> **Slide 65** · Fillercell — Redundant via, QoR, threshold_voltage_groups, check_routes 결과
+> **Slide 65** · Fillercell — check_pg_connectivity, check_lvs, check_legality, check_pg_drc 결과
+
+![slide66](images/slide66.png)
+
+> **Slide 66** · Fillercell — Redundant via, QoR, threshold_voltage_groups, check_routes 결과
 
 ## 4. Verification and Result
 
 ### 4-1. starRC
 
-![slide66](images/slide66.png)
+![slide67](images/slide67.png)
 
-> **Slide 66** · starRC — BLOCK, NDM_DATABASE, MAPPING_FILE, CORNERS_FILE, SELECTED_CORNERS, SIMULTANEOUS_MULTI_CORNER, NETLIST_FORMAT / FILE, SUMMARY_FILE, STAR_DIRECTORY 설정 항목
+> **Slide 67** · starRC — BLOCK, NDM_DATABASE, MAPPING_FILE, CORNERS_FILE, SELECTED_CORNERS, SIMULTANEOUS_MULTI_CORNER, NETLIST_FORMAT / FILE, SUMMARY_FILE, STAR_DIRECTORY 설정 항목
 
 ### 4-2. PT
 
-![slide67](images/slide67.png)
-
-> **Slide 67** · PT — multi-scenario 실행 명령어 (-num_processes: 4, -max_cores: 2), common_data / specific_data, report_multi_scenario_design
-
 ![slide68](images/slide68.png)
 
-> **Slide 68** · PT — update_timing, check_timing, report_analysis_coverage, report_timing, fix_eco_timing/drc -type setup, write_changes 흐름 설명
+> **Slide 68** · PT — multi-scenario 실행 명령어 (-num_processes: 4, -max_cores: 2), common_data / specific_data, report_multi_scenario_design
 
 ![slide69](images/slide69.png)
 
-> **Slide 69** · PT — UITE-305, PTE-003 설명
+> **Slide 69** · PT — update_timing, check_timing, report_analysis_coverage, report_timing, fix_eco_timing/drc -type setup, write_changes 흐름 설명
 
 ![slide70](images/slide70.png)
 
-> **Slide 70** · PT — (1.16V) report_analysis_coverage, report_timing
+> **Slide 70** · PT — UITE-305, PTE-003 설명
 
 ![slide71](images/slide71.png)
 
-> **Slide 71** · PT — pre (0.78V) fix_eco_timing / fix_eco_drc: report_analysis_coverage, report_timing, report_constraints -all_violators / pba_mode
+> **Slide 71** · PT — (1.16V) report_analysis_coverage, report_timing
 
 ![slide72](images/slide72.png)
 
-> **Slide 72** · PT — post (0.78V) fix_eco_timing / fix_eco_drc: report_analysis_coverage, report_timing, report_constraints -all_violators / pba_mode
+> **Slide 72** · PT — pre (0.78V) fix_eco_timing / fix_eco_drc: report_analysis_coverage, report_timing, report_constraints -all_violators / pba_mode
 
 ![slide73](images/slide73.png)
 
-> **Slide 73** · PT — (0.78V) size_cell DU/DP_OP_16_127_9689/R_133 DFFASX1_LVT: report_analysis_coverage, report_timing, report_constraints -all_violators / pba_mode
+> **Slide 73** · PT — post (0.78V) fix_eco_timing / fix_eco_drc: report_analysis_coverage, report_timing, report_constraints -all_violators / pba_mode
+
+![slide74](images/slide74.png)
+
+> **Slide 74** · PT — (0.78V) size_cell DU/DP_OP_16_127_9689/R_133 DFFASX1_LVT: report_analysis_coverage, report_timing, report_constraints -all_violators / pba_mode
 
 ### 4-3. ICV
 
@@ -403,53 +407,57 @@
 | NIMP.S.1 / PIMP.S.1 | Filler cell이 없이 spacing 발생 | Filler cell을 다시 깔아도 해결 X → Cell을 옮김 |
 | VIA3.B.1 | Redundant via 조건 만족해야 함 (M3와 M4 Spacing이 0.2 µm보다 넓은 곳은 VIA를 단독으로 사용 X) | SRAM 내부 error이기에 waiver 분류 |
 
-![slide74](images/slide74.png)
-
-> **Slide 74** · ICV — set_app_options (signoff.check_drc.*), signoff_check_drc, check_all_runset_layers, error_data 설명
-
 ![slide75](images/slide75.png)
 
-> **Slide 75** · ICV_DRC — M1.S.9, M1.W.2.1, NIMP.S.1/PIMP.S.1, VIA3.B.1 위반 원인과 조치
+> **Slide 75** · ICV — set_app_options (signoff.check_drc.*), signoff_check_drc, check_all_runset_layers, error_data 설명
 
 ![slide76](images/slide76.png)
 
-> **Slide 76** · ICV — M1.S.9, M1.W.2.1 위반 위치 레이아웃
+> **Slide 76** · ICV_DRC — M1.S.9, M1.W.2.1, NIMP.S.1/PIMP.S.1, VIA3.B.1 위반 원인과 조치
 
 ![slide77](images/slide77.png)
 
-> **Slide 77** · ICV — NIMP.S.1/PIMP.S.1, VIA3.B.1 위반 위치 레이아웃
+> **Slide 77** · ICV — M1.S.9, M1.W.2.1 위반 위치 레이아웃
 
 ![slide78](images/slide78.png)
 
-> **Slide 78** · ICV — check_legality failed, route_eco, Cell Overlap error 발생
+> **Slide 78** · ICV — NIMP.S.1/PIMP.S.1, VIA3.B.1 위반 위치 레이아웃
 
 ![slide79](images/slide79.png)
 
-> **Slide 79** · ICV — legalize_placement -incremental 후 check_legality succeeded
+> **Slide 79** · ICV — check_legality failed, route_eco, Cell Overlap error 발생
 
 ![slide80](images/slide80.png)
 
-> **Slide 80** · ICV — write_gds, write_verilog, icv_nettran 설정 설명
+> **Slide 80** · ICV — legalize_placement -incremental 후 check_legality succeeded
 
 ![slide81](images/slide81.png)
 
-> **Slide 81** · ICV — sp-autoDetectBusdelimiter를 안 했을 시 생기는 warning
+> **Slide 81** · ICV — write_gds, write_verilog, icv_nettran 설정 설명
 
 ![slide82](images/slide82.png)
 
-> **Slide 82** · ICV — LVS 설정: DECK_TYPE, CROSS_REFERENCE, ICV_RUN_FILE_DIR, openaccess_options, library, schematic, error_options 설명
+> **Slide 82** · ICV — sp-autoDetectBusdelimiter를 안 했을 시 생기는 warning
 
 ![slide83](images/slide83.png)
 
-> **Slide 83** · ICV LVS 확인 — DFFASX1_HVT 내부 NMOS Transistor Instance (MN2/3)의 Property Mismatch 확인 → lib 문제, Cell을 DFFASX1_HVT에서 DFFASX2_HVT로 변경
+> **Slide 83** · ICV — LVS 설정: DECK_TYPE, CROSS_REFERENCE, ICV_RUN_FILE_DIR, openaccess_options, library, schematic, error_options 설명
 
 ![slide84](images/slide84.png)
 
-> **Slide 84** · ICV — size_cell DU/R_78 DFFASX2_HVT
+> **Slide 84** · ICV LVS 확인 — DFFASX1_HVT 내부 NMOS Transistor Instance (MN2/3)의 Property Mismatch 확인 → lib 문제, Cell을 DFFASX1_HVT에서 DFFASX2_HVT로 변경
 
 ![slide85](images/slide85.png)
 
-> **Slide 85** · ICV LVS 확인 — 결과
+> **Slide 85** · ICV — size_cell DU/R_78 DFFASX2_HVT
+
+![slide86](images/slide86.png)
+
+> **Slide 86** · ICV LVS 확인 — 결과
+
+![slide87](images/slide87.png)
+
+> **Slide 87** · ICV — report_timing -significant_digits 5 -through DU/R_78: DFFASX1_HVT / DFFASX2_HVT 비교, slack (MET) 0.65258 → 0.68614
 
 ---
 
