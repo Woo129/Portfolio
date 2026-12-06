@@ -10,9 +10,9 @@
 
 | # | Session | 발표일 | 주요 내용 |
 | --- | --- | --- | --- |
-| 1 | [**Error Detector Design Project**](./01_TOP/README.md) | 2026.10.12 | 5단 Pipeline · DC 합성 · **ICC2** (Floorplan ~ Fillercell) |
+| 1 | [**Error Detector Design Project**](./01_TOP/README.md) | 2026.10.12 | 4단 Pipeline · DC 합성 · **ICC2** (Floorplan ~ Fillercell) |
 | 2 | [**CISC Design Project**](./02_CISC/README.md) | 2026.10.29 | Multi-cycle FSM CISC · DC 합성 · **L자형 ICC2** · MCMM · **starRC / PT** |
-| 3 | [**RISC Design Project**](./03_RISC/README.md) | 2026.11.27 | 16-bit RISC + SRAM1RW64x8 X2 · DC 합성 · ICC2 · **starRC / PT / ICV** · Samsung vs TSMC 비교 |
+| 3 | [**RISC Design Project**](./03_RISC/README.md) | 2026.11.27 | 16-bit RISC + SRAM1RW64x8 X2 · DC 합성 · ICC2 · **starRC / PT / ICV** |
 
 <table>
   <tr>
